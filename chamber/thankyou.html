@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thank you for applying to join the Winneba Chamber of Commerce and Industry. Review the membership application details you submitted.">
+  <meta name="author" content="Samuel Motey Howard">
+  <meta name="theme-color" content="#08264b">
+
+  <meta property="og:title" content="Thank You for Applying | Winneba Chamber of Commerce">
+  <meta property="og:description" content="Your membership application to the Winneba Chamber of Commerce and Industry has been received.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samcodeithub.github.io/wdd231/chamber/thankyou.html">
+  <meta property="og:image" content="https://samcodeithub.github.io/wdd231/chamber/images/wcci.webp">
+  <meta property="og:image:alt" content="Winneba Chamber of Commerce and Industry logo">
+
+  <title>Thank You | Winneba Chamber of Commerce and Industry</title>
+  <link rel="icon" href="images/wcci.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/thankyou.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Winneba Chamber of Commerce and Industry home">
+        <img src="images/wcci.webp" alt="Winneba Chamber of Commerce and Industry logo" width="58" height="58">
+        <span>Winneba Chamber of<br><strong>Commerce &amp; Industry</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html" class="active">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="page-heading">
+      <p class="eyebrow">Application received</p>
+      <h1>Thank you for applying!</h1>
+      <p class="page-intro">We appreciate your interest in the Winneba Chamber of Commerce and Industry. A member of our team will contact you soon about the next steps.</p>
+    </div>
+
+    <section class="thanks-card" aria-labelledby="summary-title">
+      <h2 id="summary-title">Your application details</h2>
+      <dl class="submitted-data">
+        <dt>First Name</dt><dd id="first"></dd>
+        <dt>Last Name</dt><dd id="last"></dd>
+        <dt>Email</dt><dd id="email"></dd>
+        <dt>Mobile Phone</dt><dd id="phone"></dd>
+        <dt>Business / Organization</dt><dd id="organization"></dd>
+        <dt>Submitted On</dt><dd id="timestamp"></dd>
+      </dl>
+      <a class="cta-button" href="index.html">Back to Home <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <a class="footer-brand" href="index.html">Winneba Chamber of Commerce and Industry</a>
+        <p>Winneba, Central Region, Ghana</p>
+        <p>Supporting business, opportunity, and community.</p>
+      </div>
+      <div class="footer-course">
+        <p><strong>Samuel Motey Howard</strong></p>
+        <p>WDD 231 Class Project</p>
+        <p>© <span id="current-year"></span> WCCI</p>
+        <p>Last modified: <span id="last-modified"></span></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

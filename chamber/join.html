@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply to join the Winneba Chamber of Commerce and Industry. Compare NP, Bronze, Silver, and Gold membership benefits and submit your application.">
+  <meta name="author" content="Samuel Motey Howard">
+  <meta name="theme-color" content="#08264b">
+
+  <meta property="og:title" content="Join the Winneba Chamber of Commerce and Industry">
+  <meta property="og:description" content="Become a member of WCCI and grow your business with networking, training, events, and advertising in Winneba.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samcodeithub.github.io/wdd231/chamber/join.html">
+  <meta property="og:image" content="https://samcodeithub.github.io/wdd231/chamber/images/wcci.webp">
+  <meta property="og:image:alt" content="Winneba Chamber of Commerce and Industry logo">
+
+  <title>Join | Winneba Chamber of Commerce and Industry</title>
+  <link rel="icon" href="images/wcci.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/join.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Winneba Chamber of Commerce and Industry home">
+        <img src="images/wcci.webp" alt="Winneba Chamber of Commerce and Industry logo" width="58" height="58">
+        <span>Winneba Chamber of<br><strong>Commerce &amp; Industry</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html" class="active" aria-current="page">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="page-heading">
+      <p class="eyebrow">Membership</p>
+      <h1>Join the Winneba Chamber</h1>
+      <p class="page-intro">Grow your business with local connections, training, events, and advertising. Fill out the application below and choose the membership level that fits your organization.</p>
+    </div>
+
+    <div class="join-layout">
+      <form class="join-form" action="thankyou.html" method="get">
+        <fieldset>
+          <legend>Your details</legend>
+          <label>First Name *
+            <input type="text" name="first" title="Enter your first name" autocomplete="given-name" required>
+          </label>
+          <label>Last Name *
+            <input type="text" name="last" title="Enter your last name" autocomplete="family-name" required>
+          </label>
+          <label>Organizational Title
+            <input type="text" name="orgtitle" title="At least 7 characters: letters, hyphens, and spaces only" autocomplete="organization-title" pattern="[A-Za-z\-\s]{7,}">
+          </label>
+          <label>Email *
+            <input type="email" name="email" title="Enter a valid email address" autocomplete="email" placeholder="name@example.com" required>
+          </label>
+          <label>Mobile Phone *
+            <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel" required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your organization</legend>
+          <label>Business / Organization Name *
+            <input type="text" name="organization" title="Enter your business or organization name" autocomplete="organization" required>
+          </label>
+          <label>Membership Level *
+            <select name="membership" title="Choose a membership level" autocomplete="off" required>
+              <option value="" disabled selected>Select a membership level</option>
+              <option value="np">NP Membership (non-profit, no fee)</option>
+              <option value="bronze">Bronze Membership</option>
+              <option value="silver">Silver Membership</option>
+              <option value="gold">Gold Membership</option>
+            </select>
+          </label>
+          <label>Business / Organization Description
+            <textarea name="description" title="Briefly describe your business or organization" autocomplete="off" rows="4"></textarea>
+          </label>
+        </fieldset>
+
+        <input type="hidden" name="timestamp" id="timestamp">
+        <p class="form-note">* Required field</p>
+        <input type="submit" class="submit-button" value="Submit Application">
+      </form>
+
+      <section class="membership-cards" aria-labelledby="levels-title">
+        <h2 id="levels-title">Membership Levels</h2>
+        <article class="level-card np">
+          <h3>NP Membership</h3>
+          <p>For non-profit organizations. No fee.</p>
+          <a href="#np-modal" class="level-link" data-modal="np-modal">View benefits</a>
+        </article>
+        <article class="level-card bronze">
+          <h3>Bronze Membership</h3>
+          <p>An affordable start for small businesses.</p>
+          <a href="#bronze-modal" class="level-link" data-modal="bronze-modal">View benefits</a>
+        </article>
+        <article class="level-card silver">
+          <h3>Silver Membership</h3>
+          <p>More visibility and training for growing businesses.</p>
+          <a href="#silver-modal" class="level-link" data-modal="silver-modal">View benefits</a>
+        </article>
+        <article class="level-card gold">
+          <h3>Gold Membership</h3>
+          <p>Top exposure and every chamber benefit.</p>
+          <a href="#gold-modal" class="level-link" data-modal="gold-modal">View benefits</a>
+        </article>
+      </section>
+    </div>
+
+    <dialog id="np-modal" class="level-modal" aria-labelledby="np-modal-title">
+      <h2 id="np-modal-title">NP Membership Benefits</h2>
+      <p class="modal-price">Free for non-profit organizations</p>
+      <ul>
+        <li>Listing in the chamber business directory</li>
+        <li>Monthly chamber newsletter</li>
+        <li>Invitations to community networking events</li>
+        <li>Volunteer and partnership opportunities</li>
+      </ul>
+      <button type="button" class="modal-close">Close</button>
+    </dialog>
+
+    <dialog id="bronze-modal" class="level-modal" aria-labelledby="bronze-modal-title">
+      <h2 id="bronze-modal-title">Bronze Membership Benefits</h2>
+      <p class="modal-price">GH₵ 300 per year</p>
+      <ul>
+        <li>Everything in NP Membership</li>
+        <li>Business directory listing with logo</li>
+        <li>10% discount on chamber events</li>
+        <li>One free business training workshop per year</li>
+      </ul>
+      <button type="button" class="modal-close">Close</button>
+    </dialog>
+
+    <dialog id="silver-modal" class="level-modal" aria-labelledby="silver-modal-title">
+      <h2 id="silver-modal-title">Silver Membership Benefits</h2>
+      <p class="modal-price">GH₵ 750 per year</p>
+      <ul>
+        <li>Everything in Bronze Membership</li>
+        <li>Chance to appear in home page business spotlights</li>
+        <li>20% discount on chamber events</li>
+        <li>Quarterly marketing and finance training</li>
+        <li>Social media feature on chamber pages</li>
+      </ul>
+      <button type="button" class="modal-close">Close</button>
+    </dialog>
+
+    <dialog id="gold-modal" class="level-modal" aria-labelledby="gold-modal-title">
+      <h2 id="gold-modal-title">Gold Membership Benefits</h2>
+      <p class="modal-price">GH₵ 1,500 per year</p>
+      <ul>
+        <li>Everything in Silver Membership</li>
+        <li>Priority placement in home page business spotlights</li>
+        <li>Free entry to all chamber events and luncheons</li>
+        <li>Event sponsorship and speaking opportunities</li>
+        <li>Advertising in the chamber newsletter</li>
+      </ul>
+      <button type="button" class="modal-close">Close</button>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <a class="footer-brand" href="index.html">Winneba Chamber of Commerce and Industry</a>
+        <p>Winneba, Central Region, Ghana</p>
+        <p>Supporting business, opportunity, and community.</p>
+      </div>
+      <div class="footer-course">
+        <p><strong>Samuel Motey Howard</strong></p>
+        <p>WDD 231 Class Project</p>
+        <p>© <span id="current-year"></span> WCCI</p>
+        <p>Last modified: <span id="last-modified"></span></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

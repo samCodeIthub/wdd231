@@ -24,7 +24,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+  .business-card, .menu-toggle span { transition: none; }
+  .level-card { animation: none; }
 }
 
 /* HOME PAGE: larger screens */
@@ -47,4 +48,13 @@
   .spotlight-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .spotlight-card { grid-template-columns: 95px minmax(0, 1fr); }
   .spotlight-image { width: 95px; height: 125px; }
+}
+
+/* JOIN AND THANK YOU PAGES: larger screens */
+@media (min-width: 800px) {
+  .join-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+  .join-form { padding: 1.75rem; }
+  .submit-button { width: auto; padding: 0 2rem; }
+  .submitted-data { grid-template-columns: max-content 1fr; }
+  .submitted-data dd { margin: 0; }
 }

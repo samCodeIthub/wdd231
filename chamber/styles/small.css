@@ -702,3 +702,75 @@ a:focus-visible {
 .submitted-data dt { color: var(--primary-color); font-weight: 700; }
 .submitted-data dd { margin: 0 0 0.6rem; overflow-wrap: anywhere; }
 .thanks-card .cta-button { margin-top: 1rem; }
+
+/* DISCOVER PAGE (small screens: up to 640px) */
+.visit-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem 1rem;
+  border-left: 6px solid var(--secondary-color);
+  border-radius: var(--radius);
+  background: var(--secondary-light);
+  color: var(--primary-dark);
+  font-weight: 600;
+}
+.visit-banner[hidden] { display: none; }
+#close-visit {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--primary-dark);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.discover-grid {
+  display: grid;
+  gap: 1.2rem;
+  align-items: start;
+  grid-template-columns: 1fr;
+  grid-template-areas: "a" "b" "c" "d" "e" "f" "g" "h";
+}
+.area-a { grid-area: a; }
+.area-b { grid-area: b; }
+.area-c { grid-area: c; }
+.area-d { grid-area: d; }
+.area-e { grid-area: e; }
+.area-f { grid-area: f; }
+.area-g { grid-area: g; }
+.area-h { grid-area: h; }
+.place-card {
+  display: grid;
+  grid-template-areas: "title" "photo" "address" "text" "button";
+  gap: 0.6rem;
+  padding: 1rem;
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-top: 5px solid var(--primary-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.place-card h2 { grid-area: title; color: var(--primary-color); font-size: 1.2rem; }
+.place-card figure { grid-area: photo; margin: 0; overflow: hidden; border-radius: 8px; }
+.place-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.place-card address { grid-area: address; color: var(--muted-text); font-size: 0.88rem; }
+.place-card p { grid-area: text; font-size: 0.95rem; }
+.learn-more {
+  grid-area: button;
+  justify-self: start;
+  align-self: start;
+  min-height: 44px;
+  padding: 0.5rem 1.2rem;
+  border: 2px solid var(--primary-color);
+  border-radius: 8px;
+  background: var(--primary-color);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.learn-more:hover { background: var(--surface-color); color: var(--primary-color); }
+.level-modal address { margin-bottom: 0.6rem; color: var(--muted-text); }
+.dialog-more { margin-bottom: 1.2rem; }

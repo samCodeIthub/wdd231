@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Winneba, Ghana: the Muni Lagoon, Aboakyer Festival, beaches, heritage sites, and markets that make our town a great place to live and do business.">
+  <meta name="author" content="Samuel Motey Howard">
+  <meta name="theme-color" content="#08264b">
+
+  <meta property="og:title" content="Discover Winneba | Winneba Chamber of Commerce and Industry">
+  <meta property="og:description" content="Explore eight places of interest in Winneba, from the Muni-Pomadze Ramsar Site to the famous Aboakyer Festival.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samcodeithub.github.io/wdd231/chamber/discover.html">
+  <meta property="og:image" content="https://samcodeithub.github.io/wdd231/chamber/images/wcci.webp">
+  <meta property="og:image:alt" content="Winneba Chamber of Commerce and Industry logo">
+
+  <title>Discover Winneba | Winneba Chamber of Commerce and Industry</title>
+  <link rel="icon" href="images/wcci.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/discover.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Winneba Chamber of Commerce and Industry home">
+        <img src="images/wcci.webp" alt="Winneba Chamber of Commerce and Industry logo" width="58" height="58">
+        <span>Winneba Chamber of<br><strong>Commerce &amp; Industry</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="discover.html" class="active" aria-current="page">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="page-heading">
+      <p class="eyebrow">Explore our town</p>
+      <h1>Discover Winneba</h1>
+      <p class="page-intro">Winneba is a coastal town in Ghana's Central Region, known for its lagoon and beaches, its university, and the famous Aboakyer Festival. Here are eight places worth visiting.</p>
+    </div>
+
+    <div class="visit-banner" role="status">
+      <p id="visit-message"></p>
+      <button type="button" id="close-visit" aria-label="Close visit message">✕</button>
+    </div>
+
+    <div id="discover-grid" class="discover-grid"></div>
+
+    <dialog id="place-dialog" class="level-modal" aria-labelledby="place-dialog-title">
+      <h2 id="place-dialog-title">Place details</h2>
+      <address></address>
+      <p class="dialog-more"></p>
+      <button type="button" class="modal-close">Close</button>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <a class="footer-brand" href="index.html">Winneba Chamber of Commerce and Industry</a>
+        <p>Winneba, Central Region, Ghana</p>
+        <p>Supporting business, opportunity, and community.</p>
+      </div>
+      <div class="footer-course">
+        <p><strong>Samuel Motey Howard</strong></p>
+        <p>WDD 231 Class Project</p>
+        <p>© <span id="current-year"></span> WCCI</p>
+        <p>Last modified: <span id="last-modified"></span></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

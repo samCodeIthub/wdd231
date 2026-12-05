@@ -243,7 +243,16 @@ select, input, textarea {
 .bar.exam, .key.exam::before { background: var(--text); }
 
 /* Record form and confirmation */
-.record-form { max-width: 720px; }
+.record-layout { display: grid; gap: 1.5rem; }
+.field-row { display: grid; gap: 0 1rem; }
+.tips-card {
+  padding: 1.2rem;
+  background: var(--soft);
+  border-radius: var(--radius);
+}
+.tips-card img { margin-bottom: 1rem; border-radius: 8px; }
+.tips-card h2 { font-size: 1.2rem; }
+.tips-card li { margin-bottom: 0.5rem; }
 fieldset { margin-bottom: 1rem; padding: 0; border: 0; }
 legend {
   width: 100%;
@@ -271,22 +280,3 @@ legend {
 .site-footer { margin-top: 2rem; padding: 1.5rem 0; background: var(--primary); color: var(--surface); }
 .footer-inner { display: grid; gap: 0.3rem; }
 .site-footer a { color: var(--surface); font-weight: 600; }
-
-/* Larger screens */
-@media (min-width: 700px) {
-  .menu-button { display: none; }
-  .main-nav { display: block; width: auto; padding: 0; }
-  .main-nav ul { display: flex; gap: 0.4rem; }
-  .hero-inner, .how-it-works { grid-template-columns: 1fr 1fr; }
-  .improved-grid { grid-template-columns: repeat(3, 1fr); }
-  .filters { grid-template-columns: 1fr 1fr auto; align-items: end; }
-  .student-grid { grid-template-columns: repeat(2, 1fr); }
-  .confirm-list { grid-template-columns: max-content 1fr; }
-  .confirm-list dd { margin: 0; }
-  .record-form { padding: 1.8rem; }
-}
-
-@media (min-width: 1000px) {
-  .student-grid { grid-template-columns: repeat(3, 1fr); }
-  .footer-inner { grid-template-columns: 1fr 1fr; }
-}

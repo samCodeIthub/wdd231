@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/larger.css">
   <script src="scripts/record.js" type="module"></script>
 </head>
 <body>
@@ -41,52 +42,66 @@
     <h1>Record Scores</h1>
     <p class="intro">Enter a score you have marked. It will be added to the student's progress chart on the Students page.</p>
 
-    <form class="record-form" action="confirmation.html" method="get">
-      <fieldset>
-        <legend>Assessment details</legend>
-        <label>Student *
-          <select id="student" name="student" required>
-            <option value="" disabled selected>Select a student</option>
-          </select>
-        </label>
-        <label>Subject *
-          <select name="subject" required>
-            <option value="" disabled selected>Select a subject</option>
-            <option value="Mathematics">Mathematics</option>
-            <option value="English">English</option>
-            <option value="Science">Science</option>
-          </select>
-        </label>
-        <fieldset class="radio-group">
-          <legend>Type of assessment *</legend>
-          <label><input type="radio" name="type" value="exercise" required> Class exercise</label>
-          <label><input type="radio" name="type" value="quiz"> Quiz</label>
-          <label><input type="radio" name="type" value="test"> Test</label>
-          <label><input type="radio" name="type" value="exam"> Exam</label>
+    <div class="record-layout">
+      <form class="record-form" action="confirmation.html" method="get">
+        <fieldset>
+          <legend>Assessment details</legend>
+          <label>Student *
+            <select id="student" name="student" required>
+              <option value="" disabled selected>Select a student</option>
+            </select>
+          </label>
+          <label>Subject *
+            <select name="subject" required>
+              <option value="" disabled selected>Select a subject</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="English">English</option>
+              <option value="Science">Science</option>
+            </select>
+          </label>
+          <fieldset class="radio-group">
+            <legend>Type of assessment *</legend>
+            <label><input type="radio" name="type" value="exercise" required> Class exercise</label>
+            <label><input type="radio" name="type" value="quiz"> Quiz</label>
+            <label><input type="radio" name="type" value="test"> Test</label>
+            <label><input type="radio" name="type" value="exam"> Exam</label>
+          </fieldset>
+          <label>Assessment name *
+            <input type="text" name="label" placeholder="e.g. Quiz 2" required minlength="3" maxlength="30">
+          </label>
+          <div class="field-row">
+            <label>Score (0 to 100) *
+              <input type="number" name="score" min="0" max="100" required>
+            </label>
+            <label>Date *
+              <input type="date" id="date" name="date" required>
+            </label>
+          </div>
         </fieldset>
-        <label>Assessment name *
-          <input type="text" name="label" placeholder="e.g. Quiz 2" required minlength="3" maxlength="30">
-        </label>
-        <label>Score (0 to 100) *
-          <input type="number" name="score" min="0" max="100" required>
-        </label>
-        <label>Date *
-          <input type="date" id="date" name="date" required>
-        </label>
-      </fieldset>
-      <fieldset>
-        <legend>Teacher</legend>
-        <label>Your name *
-          <input type="text" name="teacher" autocomplete="name" required>
-        </label>
-        <label>Notes (optional)
-          <textarea name="notes" rows="3" maxlength="200"></textarea>
-        </label>
-      </fieldset>
-      <input type="hidden" id="timestamp" name="timestamp">
-      <p class="form-note">* Required field</p>
-      <button type="submit" class="button">Save score</button>
-    </form>
+        <fieldset>
+          <legend>Teacher</legend>
+          <label>Your name *
+            <input type="text" name="teacher" autocomplete="name" required>
+          </label>
+          <label>Notes (optional)
+            <textarea name="notes" rows="3" maxlength="200"></textarea>
+          </label>
+        </fieldset>
+        <input type="hidden" id="timestamp" name="timestamp">
+        <p class="form-note">* Required field</p>
+        <button type="submit" class="button">Save score</button>
+      </form>
+
+      <aside class="tips-card" aria-labelledby="tips-title">
+        <img src="images/record.svg" alt="Illustration of a clipboard with ticked checklist items" width="400" height="300" loading="lazy">
+        <h2 id="tips-title">Recording tips</h2>
+        <ul>
+          <li>Record scores soon after marking, so each student's chart stays up to date.</li>
+          <li>Use clear names such as "Quiz 2" or "Mid-term Test" so the chart labels are easy to read.</li>
+          <li>Enter every score out of 100. Convert marks first if a test was out of a different total.</li>
+        </ul>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -94,7 +109,7 @@
       <p><strong>ClassPulse</strong> · Student Progress Tracker</p>
       <p>© <span id="year"></span> Samuel Motey Howard · WDD 231 Final Project</p>
       <p>Last modified: <span id="last-modified"></span></p>
-      <p><a id="video-link" href="#">Project video demonstration</a> · <a href="attributions.html">Attributions</a></p>
+      <p><a href="https://www.loom.com/share/e5ce6563c9564d98b481d5454b9fc189">Project video demonstration</a> · <a href="attributions.html">Attributions</a></p>
     </div>
   </footer>
 </body>

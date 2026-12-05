@@ -1,0 +1,20 @@
+/* ClassPulse – layouts for larger screens (tablet and desktop) */
+@media (min-width: 700px) {
+  .menu-button { display: none; }
+  .main-nav { display: block; width: auto; padding: 0; }
+  .main-nav ul { display: flex; gap: 0.4rem; }
+  .hero-inner, .how-it-works { grid-template-columns: 1fr 1fr; }
+  .improved-grid { grid-template-columns: repeat(3, 1fr); }
+  .filters { grid-template-columns: 1fr 1fr auto; align-items: end; }
+  .student-grid { grid-template-columns: repeat(2, 1fr); }
+  .confirm-list { grid-template-columns: max-content 1fr; }
+  .confirm-list dd { margin: 0; }
+  .record-form { padding: 1.8rem; }
+  .record-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+  .field-row { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1000px) {
+  .student-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}

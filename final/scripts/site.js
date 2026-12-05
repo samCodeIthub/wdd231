@@ -1,7 +1,7 @@
 // Shared header menu and footer code used on every ClassPulse page.
 
 // Replace this with the link to your public demonstration video.
-export const VIDEO_URL = "https://www.youtube.com/";
+export const VIDEO_URL = "https://www.loom.com/share/e5ce6563c9564d98b481d5454b9fc189";
 
 export function setupMenu() {
   const menuButton = document.querySelector("#menu-button");

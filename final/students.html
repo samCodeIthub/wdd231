@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse every student's average, latest score, and progress trend, filter by class or subject, and open a bar chart of their results.">
+  <meta name="author" content="Samuel Motey Howard">
+  <meta property="og:title" content="Student Progress Cards and Charts | ClassPulse">
+  <meta property="og:description" content="Filter students by class or subject and open bar charts showing each learner's results across the term.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samcodeithub.github.io/wdd231/final/students.html">
+  <meta property="og:image" content="https://samcodeithub.github.io/wdd231/final/images/hero.svg">
+  <meta property="og:image:alt" content="ClassPulse bar chart illustration">
+  <title>Students | ClassPulse Student Progress Tracker</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/students.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Class<span>Pulse</span></a>
+      <button id="menu-button" class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="students.html" class="active" aria-current="page">Students</a></li>
+          <li><a href="record.html">Record Scores</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap page">
+    <h1>Students</h1>
+    <p class="intro">Filter the class to find students who need attention, then open a student's chart to see their results over the term.</p>
+
+    <form class="filters" aria-label="Filter students">
+      <label>Class
+        <select id="class-filter">
+          <option value="all">All classes</option>
+          <option value="JHS 2A">JHS 2A</option>
+          <option value="JHS 2B">JHS 2B</option>
+        </select>
+      </label>
+      <label>Subject
+        <select id="subject-filter">
+          <option value="all">All subjects</option>
+          <option value="Mathematics">Mathematics</option>
+          <option value="English">English</option>
+          <option value="Science">Science</option>
+        </select>
+      </label>
+      <label class="check-label">
+        <input type="checkbox" id="attention-filter">
+        Needs attention only
+      </label>
+    </form>
+
+    <p id="student-count" class="count" aria-live="polite"></p>
+    <div id="student-list" class="student-grid">
+      <p class="message">Loading students...</p>
+    </div>
+
+    <dialog id="student-dialog" class="student-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <h2 id="dialog-title">Student progress</h2>
+        <button type="button" id="close-dialog" class="button">Close</button>
+      </div>
+      <p id="dialog-info" class="dialog-info"></p>
+      <div class="legend" aria-hidden="true">
+        <span class="key exercise">Exercise</span>
+        <span class="key quiz">Quiz</span>
+        <span class="key test">Test</span>
+        <span class="key exam">Exam</span>
+      </div>
+      <div id="dialog-charts"></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>ClassPulse</strong> · Student Progress Tracker</p>
+      <p>© <span id="year"></span> Samuel Motey Howard · WDD 231 Final Project</p>
+      <p>Last modified: <span id="last-modified"></span></p>
+      <p><a id="video-link" href="#">Project video demonstration</a> · <a href="attributions.html">Attributions</a></p>
+    </div>
+  </footer>
+</body>
+</html>

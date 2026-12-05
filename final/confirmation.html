@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmation of the score you recorded in ClassPulse, showing the student, subject, assessment, and score.">
+  <meta name="author" content="Samuel Motey Howard">
+  <meta property="og:title" content="Score Saved | ClassPulse">
+  <meta property="og:description" content="Your new score has been saved and added to the student's progress chart.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samcodeithub.github.io/wdd231/final/confirmation.html">
+  <meta property="og:image" content="https://samcodeithub.github.io/wdd231/final/images/hero.svg">
+  <meta property="og:image:alt" content="ClassPulse bar chart illustration">
+  <title>Score Saved | ClassPulse Student Progress Tracker</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/confirmation.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Class<span>Pulse</span></a>
+      <button id="menu-button" class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="students.html">Students</a></li>
+          <li><a href="record.html" class="active">Record Scores</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap page">
+    <h1>Score saved</h1>
+    <p class="intro">This score has been added to the student's progress chart.</p>
+    <section class="confirm-card" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">What you recorded</h2>
+      <dl class="confirm-list">
+        <dt>Student</dt><dd id="student-name"></dd>
+        <dt>Subject</dt><dd id="subject"></dd>
+        <dt>Assessment</dt><dd id="assessment"></dd>
+        <dt>Score</dt><dd id="score"></dd>
+        <dt>Date</dt><dd id="date"></dd>
+        <dt>Teacher</dt><dd id="teacher"></dd>
+        <dt>Notes</dt><dd id="notes"></dd>
+      </dl>
+      <div class="button-row">
+        <a class="button" href="students.html">View students</a>
+        <a class="button button-outline" href="record.html">Record another score</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>ClassPulse</strong> · Student Progress Tracker</p>
+      <p>© <span id="year"></span> Samuel Motey Howard · WDD 231 Final Project</p>
+      <p>Last modified: <span id="last-modified"></span></p>
+      <p><a id="video-link" href="#">Project video demonstration</a> · <a href="attributions.html">Attributions</a></p>
+    </div>
+  </footer>
+</body>
+</html>

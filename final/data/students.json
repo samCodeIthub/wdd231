@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "S01",
+    "name": "Ama Mensah",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 82
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 87
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 88
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 97
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 72
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 82
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 87
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 90
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 76
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 81
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 89
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 90
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "name": "Kwame Asante",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 72
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 69
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 58
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 51
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 70
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 63
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 52
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 45
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 69
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 60
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 53
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 51
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "name": "Akosua Boateng",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 68
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 66
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 63
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 68
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 68
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 69
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 67
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 63
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 72
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 72
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 69
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 73
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "name": "Kofi Owusu",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 60
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 71
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 76
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 77
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 70
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 71
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 79
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 84
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 52
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 58
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 62
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 65
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "name": "Efua Quaye",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 55
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 55
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 53
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 57
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 62
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 60
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 64
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 60
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 52
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 55
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 52
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 50
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "name": "Yaw Darko",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 71
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 62
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 55
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 50
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 67
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 61
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 54
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 50
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 66
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 66
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 57
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 56
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "name": "Abena Ofori",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 76
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 82
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 92
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 99
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 76
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 85
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 95
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 100
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 70
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 75
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 80
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 87
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "name": "Kwesi Appiah",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 53
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 55
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 52
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 53
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 56
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 57
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 58
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 58
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 54
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 52
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 53
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 51
+      }
+    ]
+  },
+  {
+    "id": "S09",
+    "name": "Adwoa Sarpong",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 65
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 60
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 56
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 49
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 52
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 47
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 39
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 34
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 60
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 56
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 50
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 46
+      }
+    ]
+  },
+  {
+    "id": "S10",
+    "name": "Kojo Annan",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 39
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 47
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 59
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 61
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 50
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 57
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 68
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 70
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 47
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 56
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 63
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 64
+      }
+    ]
+  },
+  {
+    "id": "S11",
+    "name": "Esi Arthur",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 73
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 75
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 74
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 74
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 76
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 75
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 76
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 75
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 79
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 79
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 79
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "S12",
+    "name": "Fiifi Ackah",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 56
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 59
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 65
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 71
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 56
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 61
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 64
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 72
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 53
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 57
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 59
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 62
+      }
+    ]
+  },
+  {
+    "id": "S13",
+    "name": "Afia Amoah",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 73
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 58
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 53
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 40
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 73
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 60
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 54
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 46
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 66
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 58
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 50
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 40
+      }
+    ]
+  },
+  {
+    "id": "S14",
+    "name": "Nana Yeboah",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 82
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 78
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 82
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 84
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 83
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 84
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 80
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 78
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 84
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 80
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 79
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "S15",
+    "name": "Araba Eshun",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 61
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 63
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 68
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 79
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 62
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 67
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 72
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 76
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 49
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 55
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 61
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 67
+      }
+    ]
+  },
+  {
+    "id": "S16",
+    "name": "Kweku Mensah",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 63
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 65
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 59
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 59
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 60
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 62
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 58
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 62
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 59
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 57
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 61
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 57
+      }
+    ]
+  },
+  {
+    "id": "S17",
+    "name": "Akua Danso",
+    "class": "JHS 2A",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 44
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 40
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 38
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 33
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 49
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 47
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 44
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 36
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 51
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 44
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 42
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 40
+      }
+    ]
+  },
+  {
+    "id": "S18",
+    "name": "Ekow Hammond",
+    "class": "JHS 2B",
+    "scores": [
+      {
+        "subject": "Mathematics",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 65
+      },
+      {
+        "subject": "Mathematics",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 69
+      },
+      {
+        "subject": "Mathematics",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 74
+      },
+      {
+        "subject": "Mathematics",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 84
+      },
+      {
+        "subject": "English",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 71
+      },
+      {
+        "subject": "English",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 81
+      },
+      {
+        "subject": "English",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 86
+      },
+      {
+        "subject": "English",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 88
+      },
+      {
+        "subject": "Science",
+        "type": "exercise",
+        "label": "Class Exercise 1",
+        "date": "2026-09-15",
+        "score": 72
+      },
+      {
+        "subject": "Science",
+        "type": "quiz",
+        "label": "Quiz 1",
+        "date": "2026-10-02",
+        "score": 75
+      },
+      {
+        "subject": "Science",
+        "type": "test",
+        "label": "Mid-term Test",
+        "date": "2026-10-20",
+        "score": 84
+      },
+      {
+        "subject": "Science",
+        "type": "exam",
+        "label": "End-of-term Exam",
+        "date": "2026-11-20",
+        "score": 84
+      }
+    ]
+  }
+]
